@@ -14,7 +14,7 @@
       self.modules.nixos."users/sam"
 
       # User Modules
-      self.modules.homeManager."hosts/SamsPC"
+      self.modules.nixos."hosts/SamsPC"
     ];
   };
 
