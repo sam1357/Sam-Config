@@ -43,7 +43,6 @@
   };
 
   flake.modules.homeManager."hosts/SamsPC" = {
-    # Home State Version
-    home.stateVersion = "26.05";
+    # Add any host specific home manager modules here
   };
 }

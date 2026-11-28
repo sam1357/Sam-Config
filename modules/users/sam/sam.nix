@@ -28,5 +28,8 @@
 
   flake.modules.homeManager."users/sam" = {
     imports = with self.modules.homeManager; [ terminal ];
+
+    # Home State Version
+    home.stateVersion = "26.05";
   };
 }
